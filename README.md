@@ -9,7 +9,7 @@
   PC Installed with SCILAB 
 
 # PROGRAM for LPF,HPF,BPF, BSF
-
+~~~
 clc;
 clear;
 close;
@@ -178,7 +178,7 @@ xtitle("BSF Frequency Response","Frequency / pi","Magnitude");
 xgrid();
 
 disp("All FIR Filters using Hamming Window designed successfully.");
-
+~~~
 # OUTPUT for LPF,HPF,BPF, BSF
 <img width="1832" height="867" alt="Screenshot 2026-12-08 201924" src="https://github.com/user-attachments/assets/58c35aed-68de-4e4c-860a-194b5391baa5" />
 
